@@ -2970,7 +2970,7 @@
             "country": "DE",
             "sector": "EDA / IC Packaging",
             "start": 154.13,
-            "now": 138.9,
+            "now": 137.97,
             "role": "Via Mentor Graphics, provides IC packaging and PCB design tools critical for multi-die CPU integration.",
             "significance": "Third major EDA player. IC package co-design becomes essential as CPU platforms add die-to-die complexity.",
             "keyFacts": [
@@ -3238,7 +3238,7 @@
             "country": "CH",
             "sector": "Power & Automation",
             "start": 90.56,
-            "now": 80.03,
+            "now": 79.93,
             "role": "Provides power distribution, switchgear, and automation systems for AI datacenter campuses.",
             "significance": "AI campuses require massive electrical infrastructure — ABB builds the grid-to-rack power path.",
             "keyFacts": [
